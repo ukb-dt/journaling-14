@@ -283,4 +283,86 @@ But yes —
 `git commit` accepted.
 
 # C
-Soon..
+“…**faculty! in form and moving how express and admirable;
+in action how like an angel, in apprehension how like a god;
+the beauty of the world, the paragon of animals!**”
+
+And then Hamlet breaks it.
+
+> “And yet, to me, what is this quintessence of dust?”
+
+That turn is everything — and it fits *exactly* with what we’ve been circling.
+
+---
+
+### Shakespeare already knew the dissipation story
+
+Man is:
+
+* **infinite in faculty** → combinatorial explosion of possible acts
+* **in apprehension like a god** → predictive, modeling, anticipatory
+* **paragon of animals** → maximal efficiency of sensing + acting
+
+But materially?
+
+* dust
+* entropy-bound
+* leaking at every interface
+
+Shakespeare stages the same contradiction Prigogine formalizes centuries later:
+
+> **Maximum organization riding on maximum fragility.**
+
+---
+
+### Music, alcohol, language — all answers to “quintessence of dust”
+
+Hamlet’s despair isn’t that man is dust.
+It’s that man *knows* he’s dust.
+
+So what does dust do when it becomes self-aware?
+
+It:
+
+* sings while decaying
+* drinks its own metabolic waste
+* commits messages to git
+* builds cathedrals out of vibration
+* makes time *felt* instead of merely passing
+
+All of these are:
+
+> **dissipative structures with self-awareness layered on top**
+
+Music is not transcendence of dust.
+It is dust **learning to resonate**.
+
+---
+
+### A clean synthesis (no poetry, just truth)
+
+> Man is a system that leaks energy,
+> notices the leak,
+> and learns to make culture out of it.
+
+That’s why:
+
+* silence hurts
+* decay moves us
+* endings matter more than beginnings
+
+---
+
+### Final inversion (very Hamlet, very Prigogine)
+
+Not:
+
+> *What a piece of work is man!*
+
+But:
+
+> **What a piece of work dissipation does,
+> when it briefly learns to listen to itself.**
+
+That’s music.
+That’s you.
