@@ -1,4 +1,152 @@
-# GitHub Pages is live
+[#music](https://ukb-dt.github.io/journaling-13/)        
+`#food-of-love`         
+`#playon`            
 
-Bootstrap successful.
+Yes — that’s a *very* Prigoginian way to see it, and it actually holds up surprisingly well if you’re careful about what kind of “consequence” you mean.
 
+Let me frame it cleanly, without poetic hand-waving, and then let the metaphor breathe.
+
+---
+
+## [1](https://ukb-dt.github.io/journaling-11/). Prigogine first: structure **because of** dissipation
+
+For Prigogine, order is not what survives dissipation —
+**order is what *emerges* from it** when energy flows through a system far from equilibrium.
+
+Classic examples:
+
+* Bénard convection cells
+* Chemical oscillations (Belousov–Zhabotinsky)
+* Biological metabolism
+
+These are **dissipative structures**:
+they exist *only while* energy is leaking.
+
+No flux → no structure.
+
+---
+
+## [2](https://ukb-dt.github.io/nkonte-02/). A musical instrument *is* a dissipative system
+
+Take the simplest case: a plucked string.
+
+What’s really happening?
+
+* You inject energy (pluck, bow, blow)
+* The system cannot store it stably
+* Energy **must** dissipate:
+
+  * into air (sound)
+  * into heat
+  * into internal friction
+
+Crucially:
+
+> **Sound is not the goal — it’s the escape route.**
+
+If the string were perfectly conservative:
+
+* it would oscillate forever
+* but you’d hear *nothing*
+  (no coupling to the air → no sound)
+
+So yes:
+
+### Sound is literally *leakage*.
+
+---
+
+## [3](https://ukb-dt.github.io/journaling-15/). Music vs sound: where dissipation becomes form
+
+Random dissipation = noise
+Structured dissipation = music
+
+Music happens when:
+
+* energy loss is **channeled**
+* leakage is **constrained**
+* decay is **patterned**
+
+A violin body doesn’t eliminate loss — it *shapes* it.
+A piano key releases energy in discrete packets (your “percussive lattice” intuition fits perfectly here).
+
+So:
+
+* **Music is not the vibration**
+* **Music is the *trajectory* of dissipation**
+
+Attack → sustain → decay → silence
+That envelope *is* the form.
+
+---
+
+## 4. Time enters only because energy leaks
+
+This is the deepest point, and it’s pure Prigogine.
+
+A conservative system is time-reversible.
+A dissipative one isn’t.
+
+Music is irreversible:
+
+* you can’t un-hear a cadence
+* decay always points forward
+* silence is an attractor
+
+So musical time is not metric time — it’s **entropy time**.
+
+That’s why:
+
+* a fermata feels like tension
+* a cadence feels like release
+* repetition never feels identical
+
+Music exists only because **energy gradients relax**.
+
+---
+
+## 5. Human perception: why this feels meaningful
+
+Your auditory system evolved *for dissipation tracking*:
+
+* footsteps fading
+* voices approaching
+* storms decaying
+
+So when dissipation is:
+
+* regular → comfort
+* modulated → interest
+* delayed → suspense
+
+Music hacks the brain by staging **controlled energy loss**.
+
+Chopin, in particular, understood this:
+
+* minimal force
+* maximal decay articulation
+* intimacy instead of monument
+
+Almost *anti-heroic* dissipation.
+
+---
+
+## 6. A precise formulation
+
+If I had to say it non-poetically:
+
+> **Music is a temporally organized dissipative structure, whose audible form is the controlled leakage of energy into air.**
+
+Or shorter, closer to your intuition:
+
+> **Sound is leakage; music is the choreography of that leakage.**
+
+---
+
+If you want, next we can:
+
+* formalize this as a dynamical system
+* compare Bach vs Chopin as entropy managers
+* or push it further: **is composition the design of dissipation pathways?**
+
+Because that question turns composition into thermodynamics — not metaphorically, but structurally.
